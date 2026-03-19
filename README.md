@@ -1,2 +1,3 @@
-# advanced-social-platform-ayyp
-Automated issue comment bot repository
+# Advanced Social Platform Ayyp
+
+Automated issue comment bot repository.
